@@ -15,11 +15,11 @@
       "kind": "folder",
       "path": "MyTool",
       "target-membership": [
-        "MyTool",
+        "AOC2026",
       ],
       "membership-exceptions": [
         {
-          "build-phase": "MyTool/copy/Copy Files",
+          "build-phase": "AOC2026/copy/Copy Files",
           "inclusions": [
             "day01.txt",
           ],
@@ -29,15 +29,15 @@
       "kind": "group",
       "name": "Products",
       "children": [
-        { "path": "<PRODUCTS>/MyTool", "id": "000000000000000000000120", "type": "compiled.mach-o.executable", "index": false },
+        { "path": "<PRODUCTS>/AOC2026", "id": "000000000000000000000120", "type": "compiled.mach-o.executable", "index": false },
       ],
     },
   ],
   "targets": [
     {
-      "name": "MyTool",
+      "name": "AOC2026",
       "id": "000000000000000100000000",
-      "product": "Products/MyTool",
+      "product": "Products/AOC2026",
       "product-type": "tool",
       "build-phases": [
         "compile-sources",
